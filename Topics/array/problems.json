@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T11:32:15.203Z",
+  "updatedAt": "2026-12-07T11:32:25.042Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4919,7 +4919,7 @@
           "filename": "4062-transform-array-using-pair-operations.java",
           "path": "4062-transform-array-using-pair-operations/4062-transform-array-using-pair-operations.java",
           "sha": "c449b9fb6b9745f906f991f75036024ed760db4f",
-          "lastSyncedAt": "2026-10-22T18:28:24.188Z"
+          "lastSyncedAt": "2026-12-07T11:32:25.042Z"
         }
       ]
     },
