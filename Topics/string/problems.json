@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T11:28:01.910Z",
+  "updatedAt": "2026-12-07T11:29:12.549Z",
   "problems": [
     {
       "frontendId": "3",
@@ -999,7 +999,7 @@
           "filename": "1021-remove-outermost-parentheses.java",
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.java",
           "sha": "0ed1a09567833000bfd47098ee5018fd4838667a",
-          "lastSyncedAt": "2026-10-22T18:25:33.834Z"
+          "lastSyncedAt": "2026-12-07T11:29:12.549Z"
         }
       ]
     },
