@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-07T11:32:15.203Z",
+  "updatedAt": "2026-12-07T11:33:20.733Z",
   "problems": [
     {
       "frontendId": "303",
@@ -779,7 +779,7 @@
           "filename": "4058-maximum-pulse-value-after-one-subarray-rotation.java",
           "path": "4058-maximum-pulse-value-after-one-subarray-rotation/4058-maximum-pulse-value-after-one-subarray-rotation.java",
           "sha": "c63bde2220d2d30485461685bcc4fb07c4e89873",
-          "lastSyncedAt": "2026-10-22T18:29:20.776Z"
+          "lastSyncedAt": "2026-12-07T11:33:20.733Z"
         }
       ]
     },
