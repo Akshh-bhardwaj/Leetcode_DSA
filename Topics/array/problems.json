@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T11:35:47.008Z",
+  "updatedAt": "2026-12-08T06:03:01.573Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2668,6 +2668,26 @@
           "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.java",
           "sha": "d3a93f3e6a6eef8f2c1284c9eedba31ea96e3842",
           "lastSyncedAt": "2026-10-22T18:39:33.878Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "0b17e7fba48f035ba61e1eea6ab3a11bde13d36f",
+          "lastSyncedAt": "2026-12-08T06:03:01.573Z"
         }
       ]
     },
