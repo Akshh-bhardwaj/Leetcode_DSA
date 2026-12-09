@@ -5,18 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 391 | 129 | 190 | 72 |
+| 393 | 129 | 191 | 73 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 14 days | 241 |
+| 2 days | 14 days | 243 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-24 | 18 |
-| 2026-09-25 | 5 |
 | 2026-09-27 | 6 |
 | 2026-09-28 | 1 |
 | 2026-09-29 | 1 |
@@ -29,20 +27,22 @@
 | 2026-10-15 | 1 |
 | 2026-10-16 | 3 |
 | 2026-10-27 | 3 |
+| 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 245 | 63% |
-| String | 106 | 27% |
-| Hash Table | 91 | 23% |
+| Array | 247 | 63% |
+| String | 107 | 27% |
+| Hash Table | 92 | 23% |
 | Math | 74 | 19% |
 | Dynamic Programming | 65 | 17% |
 | Sorting | 62 | 16% |
 | Greedy | 42 | 11% |
 | Matrix | 42 | 11% |
-| Prefix Sum | 40 | 10% |
+| Prefix Sum | 41 | 10% |
 | Two Pointers | 37 | 9% |
 
 ## Topics
@@ -50,7 +50,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 245 |
+| [Array](Topics/array/) | 247 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
@@ -86,7 +86,7 @@
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 42 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 91 |
+| [Hash Table](Topics/hash-table/) | 92 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 16 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -108,7 +108,7 @@
 | [Ordered Set](Topics/ordered-set/) | 5 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
 | [Polygons](Topics/polygons/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 40 |
+| [Prefix Sum](Topics/prefix-sum/) | 41 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Factorization](Topics/prime-factorization/) | 1 |
 | [Queue](Topics/queue/) | 2 |
@@ -127,8 +127,8 @@
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
 | [Stack](Topics/stack/) | 25 |
-| [String](Topics/string/) | 107 |
-| [String Matching](Topics/string-matching/) | 3 |
+| [String](Topics/string/) | 108 |
+| [String Matching](Topics/string-matching/) | 4 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Tree](Topics/tree/) | 14 |
 | [Trie](Topics/trie/) | 5 |
