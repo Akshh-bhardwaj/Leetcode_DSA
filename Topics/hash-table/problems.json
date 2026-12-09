@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-07T11:35:37.391Z",
+  "updatedAt": "2026-12-09T17:43:35.676Z",
   "problems": [
     {
       "frontendId": "1",
@@ -972,6 +972,26 @@
           "path": "2196-create-binary-tree-from-descriptions/2196-create-binary-tree-from-descriptions.c",
           "sha": "8423b687b7ab0f7d142b4ccafd700689486de580",
           "lastSyncedAt": "2026-10-22T18:44:06.088Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "df10b8df0cb833cee8cea5acbca8aed64533fdea",
+          "lastSyncedAt": "2026-12-09T17:43:35.676Z"
         }
       ]
     },
