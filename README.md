@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 393 | 129 | 191 | 73 |
+| 394 | 130 | 191 | 73 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 14 days | 243 |
+| 1 days | 14 days | 244 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-27 | 6 |
 | 2026-09-28 | 1 |
 | 2026-09-29 | 1 |
 | 2026-09-30 | 2 |
@@ -29,20 +28,21 @@
 | 2026-10-27 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 247 | 63% |
+| Array | 248 | 63% |
 | String | 107 | 27% |
 | Hash Table | 92 | 23% |
 | Math | 74 | 19% |
-| Dynamic Programming | 65 | 17% |
+| Dynamic Programming | 65 | 16% |
 | Sorting | 62 | 16% |
 | Greedy | 42 | 11% |
 | Matrix | 42 | 11% |
-| Prefix Sum | 41 | 10% |
+| Prefix Sum | 42 | 11% |
 | Two Pointers | 37 | 9% |
 
 ## Topics
@@ -50,7 +50,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 247 |
+| [Array](Topics/array/) | 248 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
@@ -108,7 +108,7 @@
 | [Ordered Set](Topics/ordered-set/) | 5 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
 | [Polygons](Topics/polygons/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 41 |
+| [Prefix Sum](Topics/prefix-sum/) | 42 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Factorization](Topics/prime-factorization/) | 1 |
 | [Queue](Topics/queue/) | 2 |
