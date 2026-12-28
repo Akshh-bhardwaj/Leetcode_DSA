@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-08T06:03:01.573Z",
+  "updatedAt": "2026-12-28T06:56:18.449Z",
   "problems": [
     {
       "frontendId": "303",
@@ -44,6 +44,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "e77273650c649f21c2b3fe51f1a1b1a5424af0bb",
           "lastSyncedAt": "2026-12-07T11:27:50.334Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0724-find-pivot-index.java",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.java",
+          "sha": "801dfb7a2985eb70dc834f7eb7360c6d72279f8a",
+          "lastSyncedAt": "2026-12-28T06:56:18.449Z"
         }
       ]
     },
