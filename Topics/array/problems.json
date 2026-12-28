@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T17:43:35.676Z",
+  "updatedAt": "2026-12-28T06:56:18.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -872,6 +872,26 @@
           "path": "0717-1-bit-and-2-bit-characters/0717-1-bit-and-2-bit-characters.c",
           "sha": "c286c32a27759d568d7a5e12e9fe75691ff732fc",
           "lastSyncedAt": "2026-10-22T19:14:49.614Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0724-find-pivot-index.java",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.java",
+          "sha": "801dfb7a2985eb70dc834f7eb7360c6d72279f8a",
+          "lastSyncedAt": "2026-12-28T06:56:18.449Z"
         }
       ]
     },
