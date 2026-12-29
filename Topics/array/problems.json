@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:01:21.888Z",
+  "updatedAt": "2026-12-29T11:01:30.035Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1971,7 +1971,7 @@
           "filename": "1727-largest-submatrix-with-rearrangements.c",
           "path": "1727-largest-submatrix-with-rearrangements/1727-largest-submatrix-with-rearrangements.c",
           "sha": "1355ad090d4391686e7ad18d8f01905a8aac0c98",
-          "lastSyncedAt": "2026-12-29T06:39:47.824Z"
+          "lastSyncedAt": "2026-12-29T11:01:30.035Z"
         }
       ]
     },
