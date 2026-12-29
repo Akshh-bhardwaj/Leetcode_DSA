@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:50:48.277Z",
+  "updatedAt": "2026-12-29T10:51:01.585Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3055,7 +3055,7 @@
           "filename": "2657-find-the-prefix-common-array-of-two-arrays.c",
           "path": "2657-find-the-prefix-common-array-of-two-arrays/2657-find-the-prefix-common-array-of-two-arrays.c",
           "sha": "f1f1cbda55c70df3f015d320b7136767543148ac",
-          "lastSyncedAt": "2026-12-29T07:21:36.419Z"
+          "lastSyncedAt": "2026-12-29T10:51:01.585Z"
         }
       ]
     },
