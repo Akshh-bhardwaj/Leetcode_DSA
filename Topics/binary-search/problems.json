@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T10:56:06.652Z",
+  "updatedAt": "2026-12-29T10:56:33.185Z",
   "problems": [
     {
       "frontendId": "4",
@@ -559,7 +559,7 @@
           "filename": "3488-closest-equal-element-queries.c",
           "path": "3488-closest-equal-element-queries/3488-closest-equal-element-queries.c",
           "sha": "a53db680d4552ebdbf1f4ff2447b994fd7a75fda",
-          "lastSyncedAt": "2026-12-29T06:35:30.672Z"
+          "lastSyncedAt": "2026-12-29T10:56:33.185Z"
         }
       ]
     },
