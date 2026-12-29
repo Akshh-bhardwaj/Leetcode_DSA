@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-29T11:05:14.626Z",
+  "updatedAt": "2026-12-29T11:05:31.419Z",
   "problems": [
     {
       "frontendId": "67",
@@ -183,7 +183,7 @@
           "filename": "0868-binary-gap.c",
           "path": "0868-binary-gap/0868-binary-gap.c",
           "sha": "ecff925884b4e80085265af6e10de3e7ee485f4f",
-          "lastSyncedAt": "2026-12-29T06:43:40.385Z"
+          "lastSyncedAt": "2026-12-29T11:05:31.419Z"
         }
       ]
     },
