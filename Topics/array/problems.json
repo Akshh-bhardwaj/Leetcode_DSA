@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:22:27.950Z",
+  "updatedAt": "2026-12-29T11:22:40.853Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1831,7 +1831,7 @@
           "filename": "1590-make-sum-divisible-by-p.c",
           "path": "1590-make-sum-divisible-by-p/1590-make-sum-divisible-by-p.c",
           "sha": "87500f84cf22f01e8cc7872a7eb93e006e60e767",
-          "lastSyncedAt": "2026-10-22T19:13:31.010Z"
+          "lastSyncedAt": "2026-12-29T11:22:40.853Z"
         }
       ]
     },
