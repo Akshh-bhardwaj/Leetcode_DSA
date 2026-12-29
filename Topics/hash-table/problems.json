@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T10:43:06.287Z",
+  "updatedAt": "2026-12-29T10:43:33.850Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1171,7 +1171,7 @@
           "filename": "2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "sha": "52af87a9605c8414c4429ee146c39f0f2b8c10a7",
-          "lastSyncedAt": "2026-12-29T10:22:17.886Z"
+          "lastSyncedAt": "2026-12-29T10:43:33.850Z"
         }
       ]
     },
