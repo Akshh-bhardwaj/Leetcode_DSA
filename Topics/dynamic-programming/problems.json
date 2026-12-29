@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T11:06:39.603Z",
+  "updatedAt": "2026-12-29T11:08:02.526Z",
   "problems": [
     {
       "frontendId": "5",
@@ -691,7 +691,7 @@
           "filename": "1653-minimum-deletions-to-make-string-balanced.c",
           "path": "1653-minimum-deletions-to-make-string-balanced/1653-minimum-deletions-to-make-string-balanced.c",
           "sha": "5243f062e7e5caeb460a13baeb9bae35f4c86509",
-          "lastSyncedAt": "2026-12-29T06:45:58.889Z"
+          "lastSyncedAt": "2026-12-29T11:08:02.526Z"
         }
       ]
     },
