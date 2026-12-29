@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T11:16:47.498Z",
+  "updatedAt": "2026-12-29T11:19:00.604Z",
   "problems": [
     {
       "frontendId": "1",
@@ -351,7 +351,7 @@
           "filename": "0448-find-all-numbers-disappeared-in-an-array.c",
           "path": "0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.c",
           "sha": "106f1e6268a01bdee9db65f295c7059e9c18f1d8",
-          "lastSyncedAt": "2026-12-29T06:56:31.095Z"
+          "lastSyncedAt": "2026-12-29T11:19:00.604Z"
         }
       ]
     },
