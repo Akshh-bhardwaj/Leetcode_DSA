@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T06:16:11.161Z",
+  "updatedAt": "2026-12-29T06:16:49.855Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3155,7 +3155,7 @@
           "filename": "2813-maximum-elegance-of-a-k-length-subsequence.java",
           "path": "2813-maximum-elegance-of-a-k-length-subsequence/2813-maximum-elegance-of-a-k-length-subsequence.java",
           "sha": "bf78c9b40c8cf867f89a2303b8139e09a043bcf5",
-          "lastSyncedAt": "2026-10-22T18:33:25.327Z"
+          "lastSyncedAt": "2026-12-29T06:16:49.855Z"
         }
       ]
     },
