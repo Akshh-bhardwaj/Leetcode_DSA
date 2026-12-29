@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-29T11:18:33.474Z",
+  "updatedAt": "2026-12-29T11:18:41.240Z",
   "problems": [
     {
       "frontendId": "20",
@@ -103,7 +103,7 @@
           "filename": "0150-evaluate-reverse-polish-notation.c",
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.c",
           "sha": "96cc999b437ee7a65da6b9266b8bfdcbdc37ce0c",
-          "lastSyncedAt": "2026-12-29T06:56:13.216Z"
+          "lastSyncedAt": "2026-12-29T11:18:41.240Z"
         }
       ]
     },
