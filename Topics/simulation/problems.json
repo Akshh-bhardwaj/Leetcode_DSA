@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-29T10:58:13.897Z",
+  "updatedAt": "2026-12-29T10:58:20.953Z",
   "problems": [
     {
       "frontendId": "67",
@@ -283,7 +283,7 @@
           "filename": "2075-decode-the-slanted-ciphertext.c",
           "path": "2075-decode-the-slanted-ciphertext/2075-decode-the-slanted-ciphertext.c",
           "sha": "d79b883082ce2bbaaa260b7f9260a8a54dc795f8",
-          "lastSyncedAt": "2026-12-29T06:36:58.225Z"
+          "lastSyncedAt": "2026-12-29T10:58:20.953Z"
         }
       ]
     },
