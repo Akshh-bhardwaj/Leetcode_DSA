@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T10:55:27.821Z",
+  "updatedAt": "2026-12-29T10:57:35.316Z",
   "problems": [
     {
       "frontendId": "303",
@@ -699,7 +699,7 @@
           "filename": "3655-xor-after-range-multiplication-queries-ii.c",
           "path": "3655-xor-after-range-multiplication-queries-ii/3655-xor-after-range-multiplication-queries-ii.c",
           "sha": "e68230e6f73c4ea0b1a4d4f8f90ea9807e565842",
-          "lastSyncedAt": "2026-12-29T06:36:16.885Z"
+          "lastSyncedAt": "2026-12-29T10:57:35.316Z"
         }
       ]
     },
