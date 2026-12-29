@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:58:26.908Z",
+  "updatedAt": "2026-12-29T10:58:40.654Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3771,7 +3771,7 @@
           "filename": "3418-maximum-amount-of-money-robot-can-earn.c",
           "path": "3418-maximum-amount-of-money-robot-can-earn/3418-maximum-amount-of-money-robot-can-earn.c",
           "sha": "b15ecbeed9da3f19d4db7a731f8da2a64478b217",
-          "lastSyncedAt": "2026-12-29T06:37:17.811Z"
+          "lastSyncedAt": "2026-12-29T10:58:40.654Z"
         }
       ]
     },
