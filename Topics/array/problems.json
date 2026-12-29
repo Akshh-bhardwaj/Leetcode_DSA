@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:26:43.630Z",
+  "updatedAt": "2026-12-29T10:26:55.564Z",
   "problems": [
     {
       "frontendId": "1",
@@ -811,7 +811,7 @@
           "filename": "0560-subarray-sum-equals-k.java",
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "e77273650c649f21c2b3fe51f1a1b1a5424af0bb",
-          "lastSyncedAt": "2026-12-29T10:08:35.564Z"
+          "lastSyncedAt": "2026-12-29T10:26:55.564Z"
         }
       ]
     },
