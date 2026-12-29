@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:47:05.822Z",
+  "updatedAt": "2026-12-29T10:47:30.659Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4619,7 +4619,7 @@
           "filename": "3691-maximum-total-subarray-value-ii.c",
           "path": "3691-maximum-total-subarray-value-ii/3691-maximum-total-subarray-value-ii.c",
           "sha": "8d30c0205c3781dbdd9c1c66d984c989013b2419",
-          "lastSyncedAt": "2026-12-29T07:18:35.482Z"
+          "lastSyncedAt": "2026-12-29T10:47:30.659Z"
         }
       ]
     },
