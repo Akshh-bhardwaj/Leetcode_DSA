@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T11:04:12.441Z",
+  "updatedAt": "2026-12-29T11:04:27.921Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2107,7 +2107,7 @@
           "filename": "3666-minimum-operations-to-equalize-binary-string.c",
           "path": "3666-minimum-operations-to-equalize-binary-string/3666-minimum-operations-to-equalize-binary-string.c",
           "sha": "0f37b4f232ed3ab513425ccdef85ac022e8f6461",
-          "lastSyncedAt": "2026-12-29T06:42:40.614Z"
+          "lastSyncedAt": "2026-12-29T11:04:27.921Z"
         }
       ]
     },
