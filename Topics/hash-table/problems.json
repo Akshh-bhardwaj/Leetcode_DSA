@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T10:56:33.185Z",
+  "updatedAt": "2026-12-29T10:57:26.602Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1771,7 +1771,7 @@
           "filename": "3740-minimum-distance-between-three-equal-elements-i.c",
           "path": "3740-minimum-distance-between-three-equal-elements-i/3740-minimum-distance-between-three-equal-elements-i.c",
           "sha": "5f19dc0b53675ea98d8f7c375e1f6e07c0f3b4f4",
-          "lastSyncedAt": "2026-12-29T06:36:11.036Z"
+          "lastSyncedAt": "2026-12-29T10:57:26.602Z"
         }
       ]
     },
