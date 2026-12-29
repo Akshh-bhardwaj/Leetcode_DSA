@@ -5,7 +5,7 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-29T10:17:30.159Z",
+  "updatedAt": "2026-12-29T10:36:01.021Z",
   "problems": [
     {
       "frontendId": "836",
@@ -63,7 +63,7 @@
           "filename": "1401-circle-and-rectangle-overlapping.java",
           "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.java",
           "sha": "f72042b16087624837c1417783b94ef2ae71257c",
-          "lastSyncedAt": "2026-12-29T10:16:04.711Z"
+          "lastSyncedAt": "2026-12-29T10:36:01.021Z"
         }
       ]
     },
