@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:34:06.228Z",
+  "updatedAt": "2026-12-29T10:34:13.732Z",
   "problems": [
     {
       "frontendId": "3",
@@ -391,7 +391,7 @@
           "filename": "0205-isomorphic-strings.java",
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
           "sha": "ce43099c6eb2f1d5c88833f085c0b6f231bd3395",
-          "lastSyncedAt": "2026-12-29T10:14:28.598Z"
+          "lastSyncedAt": "2026-12-29T10:34:13.732Z"
         }
       ]
     },
