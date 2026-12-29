@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T11:23:36.098Z",
+  "updatedAt": "2026-12-29T11:29:39.005Z",
   "problems": [
     {
       "frontendId": "303",
@@ -331,7 +331,7 @@
           "filename": "2106-maximum-fruits-harvested-after-at-most-k-steps.c",
           "path": "2106-maximum-fruits-harvested-after-at-most-k-steps/2106-maximum-fruits-harvested-after-at-most-k-steps.c",
           "sha": "8d46341fe90169992106640b76b7032e319d0d4b",
-          "lastSyncedAt": "2026-10-21T19:44:23.645Z"
+          "lastSyncedAt": "2026-12-29T11:29:39.005Z"
         }
       ]
     },
