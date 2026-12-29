@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-29T11:12:38.420Z",
+  "updatedAt": "2026-12-29T11:14:12.784Z",
   "problems": [
     {
       "frontendId": "2",
@@ -523,7 +523,7 @@
           "filename": "1390-four-divisors.c",
           "path": "1390-four-divisors/1390-four-divisors.c",
           "sha": "745e38619026a9ab4d0e43ddbbdb80bc23c8e30a",
-          "lastSyncedAt": "2026-12-29T06:52:02.979Z"
+          "lastSyncedAt": "2026-12-29T11:14:12.784Z"
         }
       ]
     },
