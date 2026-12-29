@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:46:34.837Z",
+  "updatedAt": "2026-12-29T10:46:56.149Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2167,7 +2167,7 @@
           "filename": "3838-weighted-word-mapping.c",
           "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.c",
           "sha": "10b363500af1ce0fd7985ad4c004221df79db2ea",
-          "lastSyncedAt": "2026-12-29T07:18:02.509Z"
+          "lastSyncedAt": "2026-12-29T10:46:56.149Z"
         }
       ]
     },
