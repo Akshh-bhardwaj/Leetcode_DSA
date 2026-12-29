@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-29T10:18:09.672Z",
+  "updatedAt": "2026-12-29T10:26:02.377Z",
   "problems": [
     {
       "frontendId": "104",
@@ -63,7 +63,7 @@
           "filename": "0700-search-in-a-binary-search-tree.java",
           "path": "0700-search-in-a-binary-search-tree/0700-search-in-a-binary-search-tree.java",
           "sha": "587c7393964309c0c9baabbfcfb3ba8ef482a704",
-          "lastSyncedAt": "2026-12-29T10:07:54.007Z"
+          "lastSyncedAt": "2026-12-29T10:26:02.377Z"
         }
       ]
     },
