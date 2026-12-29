@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:50:40.777Z",
+  "updatedAt": "2026-12-29T10:50:48.277Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3395,7 +3395,7 @@
           "filename": "3043-find-the-length-of-the-longest-common-prefix.c",
           "path": "3043-find-the-length-of-the-longest-common-prefix/3043-find-the-length-of-the-longest-common-prefix.c",
           "sha": "705ccadedb98db55f96f43a8679c054721fd92f2",
-          "lastSyncedAt": "2026-12-29T07:21:27.416Z"
+          "lastSyncedAt": "2026-12-29T10:50:48.277Z"
         }
       ]
     },
