@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T10:48:02.156Z",
+  "updatedAt": "2026-12-29T10:49:59.855Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1331,7 +1331,7 @@
           "filename": "3121-count-the-number-of-special-characters-ii.c",
           "path": "3121-count-the-number-of-special-characters-ii/3121-count-the-number-of-special-characters-ii.c",
           "sha": "b39cfdaa893825d9a9e1960b94db6304e4e7cde9",
-          "lastSyncedAt": "2026-12-29T07:20:45.229Z"
+          "lastSyncedAt": "2026-12-29T10:49:59.855Z"
         }
       ]
     },
