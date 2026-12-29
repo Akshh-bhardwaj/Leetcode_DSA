@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:52:26.887Z",
+  "updatedAt": "2026-12-29T10:52:34.473Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3095,7 +3095,7 @@
           "filename": "2770-maximum-number-of-jumps-to-reach-the-last-index.c",
           "path": "2770-maximum-number-of-jumps-to-reach-the-last-index/2770-maximum-number-of-jumps-to-reach-the-last-index.c",
           "sha": "b6fa7a7b64b54449acfd9e03d189d0d95c80ce23",
-          "lastSyncedAt": "2026-12-29T06:31:50.648Z"
+          "lastSyncedAt": "2026-12-29T10:52:34.473Z"
         }
       ]
     },
