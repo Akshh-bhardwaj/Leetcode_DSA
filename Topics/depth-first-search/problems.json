@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-29T10:54:49.792Z",
+  "updatedAt": "2026-12-29T10:55:47.864Z",
   "problems": [
     {
       "frontendId": "104",
@@ -243,7 +243,7 @@
           "filename": "1722-minimize-hamming-distance-after-swap-operations.c",
           "path": "1722-minimize-hamming-distance-after-swap-operations/1722-minimize-hamming-distance-after-swap-operations.c",
           "sha": "c3455776d414c49a0eb371a3e9bbd2dd8ea3f2f8",
-          "lastSyncedAt": "2026-12-29T06:34:55.600Z"
+          "lastSyncedAt": "2026-12-29T10:55:47.864Z"
         }
       ]
     },
