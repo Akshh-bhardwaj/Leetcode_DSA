@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:04:51.426Z",
+  "updatedAt": "2026-12-29T11:07:07.482Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4659,7 +4659,7 @@
           "filename": "3721-longest-balanced-subarray-ii.c",
           "path": "3721-longest-balanced-subarray-ii/3721-longest-balanced-subarray-ii.c",
           "sha": "f3770c8a223983c0fe25e1c011a5c540db71a471",
-          "lastSyncedAt": "2026-12-29T06:45:06.521Z"
+          "lastSyncedAt": "2026-12-29T11:07:07.482Z"
         }
       ]
     },
