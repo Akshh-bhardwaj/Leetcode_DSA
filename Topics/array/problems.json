@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:27:32.639Z",
+  "updatedAt": "2026-12-29T11:28:22.685Z",
   "problems": [
     {
       "frontendId": "1",
@@ -231,7 +231,7 @@
           "filename": "0035-search-insert-position.c",
           "path": "0035-search-insert-position/0035-search-insert-position.c",
           "sha": "2bc6ce57d3840151d80e0c98805adc12b42d4d37",
-          "lastSyncedAt": "2026-10-22T19:18:32.215Z"
+          "lastSyncedAt": "2026-12-29T11:28:22.685Z"
         }
       ]
     },
