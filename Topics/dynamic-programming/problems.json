@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T10:57:19.796Z",
+  "updatedAt": "2026-12-29T10:58:26.908Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1239,7 +1239,7 @@
           "filename": "3661-maximum-walls-destroyed-by-robots.c",
           "path": "3661-maximum-walls-destroyed-by-robots/3661-maximum-walls-destroyed-by-robots.c",
           "sha": "d16c19375155d0c30db3cb4592f8401a701a19ca",
-          "lastSyncedAt": "2026-12-29T06:37:04.637Z"
+          "lastSyncedAt": "2026-12-29T10:58:26.908Z"
         }
       ]
     },
