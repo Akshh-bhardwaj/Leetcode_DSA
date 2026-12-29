@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-29T10:48:30.311Z",
+  "updatedAt": "2026-12-29T10:49:42.286Z",
   "problems": [
     {
       "frontendId": "2",
@@ -983,7 +983,7 @@
           "filename": "3300-minimum-element-after-replacement-with-digit-sum.c",
           "path": "3300-minimum-element-after-replacement-with-digit-sum/3300-minimum-element-after-replacement-with-digit-sum.c",
           "sha": "4386b021390db00e65c7d5db66ba51e6f8d41848",
-          "lastSyncedAt": "2026-12-29T07:20:29.770Z"
+          "lastSyncedAt": "2026-12-29T10:49:42.286Z"
         },
         {
           "language": "Java",
