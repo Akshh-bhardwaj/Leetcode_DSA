@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T10:19:22.927Z",
+  "updatedAt": "2026-12-29T10:19:27.733Z",
   "problems": [
     {
       "frontendId": "303",
@@ -779,7 +779,7 @@
           "filename": "3903-smallest-stable-index-i.java",
           "path": "3903-smallest-stable-index-i/3903-smallest-stable-index-i.java",
           "sha": "d46fdcc011e117b7fd224ac468d6d3580e78e165",
-          "lastSyncedAt": "2026-12-29T07:11:58.868Z"
+          "lastSyncedAt": "2026-12-29T10:19:27.733Z"
         }
       ]
     },
