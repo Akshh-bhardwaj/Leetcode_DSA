@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:08:14.338Z",
+  "updatedAt": "2026-12-29T11:08:27.508Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3711,7 +3711,7 @@
           "filename": "3379-transformed-array.c",
           "path": "3379-transformed-array/3379-transformed-array.c",
           "sha": "93549fde31110b49442e8cfeac808983a9dd45bd",
-          "lastSyncedAt": "2026-12-29T06:46:23.375Z"
+          "lastSyncedAt": "2026-12-29T11:08:27.508Z"
         }
       ]
     },
