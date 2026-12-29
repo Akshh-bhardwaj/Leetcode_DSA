@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:22:00.718Z",
+  "updatedAt": "2026-12-29T10:25:04.311Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1587,7 +1587,7 @@
           "filename": "2301-match-substring-after-replacement.java",
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "df10b8df0cb833cee8cea5acbca8aed64533fdea",
-          "lastSyncedAt": "2026-12-29T10:07:08.326Z"
+          "lastSyncedAt": "2026-12-29T10:25:04.311Z"
         }
       ]
     },
