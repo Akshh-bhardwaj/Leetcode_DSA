@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:59:14.255Z",
+  "updatedAt": "2026-12-29T10:59:23.607Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1747,7 +1747,7 @@
           "filename": "2839-check-if-strings-can-be-made-equal-with-operations-i.c",
           "path": "2839-check-if-strings-can-be-made-equal-with-operations-i/2839-check-if-strings-can-be-made-equal-with-operations-i.c",
           "sha": "4cad74855e1671ffc88fd349bfd02c6cce029d2a",
-          "lastSyncedAt": "2026-12-29T06:37:56.551Z"
+          "lastSyncedAt": "2026-12-29T10:59:23.607Z"
         }
       ]
     },
