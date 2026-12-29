@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T10:36:50.175Z",
+  "updatedAt": "2026-12-29T10:37:43.332Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1039,7 +1039,7 @@
           "filename": "3414-maximum-score-of-non-overlapping-intervals.java",
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "258448d61f71f21508ffe82dfd7f9276759adc72",
-          "lastSyncedAt": "2026-12-29T10:17:35.219Z"
+          "lastSyncedAt": "2026-12-29T10:37:43.332Z"
         }
       ]
     },
