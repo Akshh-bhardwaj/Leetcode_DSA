@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T10:54:12.609Z",
+  "updatedAt": "2026-12-29T10:55:27.821Z",
   "problems": [
     {
       "frontendId": "303",
@@ -419,7 +419,7 @@
           "filename": "2615-sum-of-distances.c",
           "path": "2615-sum-of-distances/2615-sum-of-distances.c",
           "sha": "2827d4ee15d9a837dfd52fbf18a950d5746d5c60",
-          "lastSyncedAt": "2026-12-29T06:34:34.789Z"
+          "lastSyncedAt": "2026-12-29T10:55:27.821Z"
         }
       ]
     },
