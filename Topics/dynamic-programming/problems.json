@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T11:09:17.303Z",
+  "updatedAt": "2026-12-29T11:09:48.437Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1199,7 +1199,7 @@
           "filename": "3651-minimum-cost-path-with-teleportations.c",
           "path": "3651-minimum-cost-path-with-teleportations/3651-minimum-cost-path-with-teleportations.c",
           "sha": "541c2cf41f995dbd75857cf2322dd8c6e049bdb8",
-          "lastSyncedAt": "2026-12-29T06:47:40.176Z"
+          "lastSyncedAt": "2026-12-29T11:09:48.437Z"
         }
       ]
     },
