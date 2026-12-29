@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-29T10:25:44.914Z",
+  "updatedAt": "2026-12-29T10:29:41.750Z",
   "problems": [
     {
       "frontendId": "303",
@@ -23,7 +23,7 @@
           "filename": "0303-range-sum-query-immutable.java",
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
           "sha": "28e160a785dc3351e1a975501953ae849fffe724",
-          "lastSyncedAt": "2026-12-29T10:10:48.105Z"
+          "lastSyncedAt": "2026-12-29T10:29:41.750Z"
         }
       ]
     },
