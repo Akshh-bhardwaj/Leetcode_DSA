@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-29T11:10:14.290Z",
+  "updatedAt": "2026-12-29T11:10:24.034Z",
   "problems": [
     {
       "frontendId": "15",
@@ -563,7 +563,7 @@
           "filename": "1877-minimize-maximum-pair-sum-in-array.c",
           "path": "1877-minimize-maximum-pair-sum-in-array/1877-minimize-maximum-pair-sum-in-array.c",
           "sha": "7582ec61131201165ed8979d7526aa815cf704f6",
-          "lastSyncedAt": "2026-12-29T06:48:18.229Z"
+          "lastSyncedAt": "2026-12-29T11:10:24.034Z"
         }
       ]
     },
