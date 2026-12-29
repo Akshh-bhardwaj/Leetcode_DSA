@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:52:51.185Z",
+  "updatedAt": "2026-12-29T10:53:06.845Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4559,7 +4559,7 @@
           "filename": "3660-jump-game-ix.c",
           "path": "3660-jump-game-ix/3660-jump-game-ix.c",
           "sha": "b5400a04151a1003686fe6fd2d00ed3b0de30db7",
-          "lastSyncedAt": "2026-12-29T06:32:23.249Z"
+          "lastSyncedAt": "2026-12-29T10:53:06.845Z"
         }
       ]
     },
