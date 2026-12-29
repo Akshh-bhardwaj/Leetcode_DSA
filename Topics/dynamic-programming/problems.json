@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T11:19:52.740Z",
+  "updatedAt": "2026-12-29T11:20:08.198Z",
   "problems": [
     {
       "frontendId": "5",
@@ -799,7 +799,7 @@
           "filename": "2147-number-of-ways-to-divide-a-long-corridor.c",
           "path": "2147-number-of-ways-to-divide-a-long-corridor/2147-number-of-ways-to-divide-a-long-corridor.c",
           "sha": "310fb5cc605397541df02d13c053f7ea43812ae7",
-          "lastSyncedAt": "2026-12-29T06:57:31.824Z"
+          "lastSyncedAt": "2026-12-29T11:20:08.198Z"
         }
       ]
     },
