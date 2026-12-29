@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T06:11:56.636Z",
+  "updatedAt": "2026-12-29T06:12:06.339Z",
   "problems": [
     {
       "frontendId": "4",
@@ -687,7 +687,7 @@
           "filename": "4056-number-of-intersecting-interval-pairs-i.java",
           "path": "4056-number-of-intersecting-interval-pairs-i/4056-number-of-intersecting-interval-pairs-i.java",
           "sha": "b0bf62aafaa90bc8e38abd3c1470c8220e999319",
-          "lastSyncedAt": "2026-12-07T11:33:41.598Z"
+          "lastSyncedAt": "2026-12-29T06:12:06.339Z"
         }
       ]
     },
