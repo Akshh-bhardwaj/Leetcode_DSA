@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:16:58.019Z",
+  "updatedAt": "2026-12-29T11:17:07.064Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1111,7 +1111,7 @@
           "filename": "0955-delete-columns-to-make-sorted-ii.c",
           "path": "0955-delete-columns-to-make-sorted-ii/0955-delete-columns-to-make-sorted-ii.c",
           "sha": "670472c20f2e68ee653692dcd5afb36835aa5ff6",
-          "lastSyncedAt": "2026-12-29T06:54:51.334Z"
+          "lastSyncedAt": "2026-12-29T11:17:07.064Z"
         }
       ]
     },
