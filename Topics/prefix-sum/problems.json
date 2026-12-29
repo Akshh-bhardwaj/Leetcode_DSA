@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T11:15:52.805Z",
+  "updatedAt": "2026-12-29T11:17:33.133Z",
   "problems": [
     {
       "frontendId": "303",
@@ -659,7 +659,7 @@
           "filename": "3652-best-time-to-buy-and-sell-stock-using-strategy.c",
           "path": "3652-best-time-to-buy-and-sell-stock-using-strategy/3652-best-time-to-buy-and-sell-stock-using-strategy.c",
           "sha": "15f7e860b49e0e37a0845ff77c11bcefb83d771c",
-          "lastSyncedAt": "2026-12-29T06:55:16.432Z"
+          "lastSyncedAt": "2026-12-29T11:17:33.133Z"
         }
       ]
     },
