@@ -5,7 +5,7 @@
     "name": "Binary Indexed Tree",
     "tagId": "28"
   },
-  "updatedAt": "2026-12-29T10:25:44.914Z",
+  "updatedAt": "2026-12-29T10:49:28.707Z",
   "problems": [
     {
       "frontendId": "307",
@@ -43,7 +43,7 @@
           "filename": "3161-block-placement-queries.c",
           "path": "3161-block-placement-queries/3161-block-placement-queries.c",
           "sha": "fb2e944e76a3c2923774f49f6d72818220f52e02",
-          "lastSyncedAt": "2026-12-29T07:20:15.934Z"
+          "lastSyncedAt": "2026-12-29T10:49:28.707Z"
         },
         {
           "language": "Java",
