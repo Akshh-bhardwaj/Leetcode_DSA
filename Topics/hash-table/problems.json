@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T06:15:09.080Z",
+  "updatedAt": "2026-12-29T06:15:59.489Z",
   "problems": [
     {
       "frontendId": "1",
@@ -771,7 +771,7 @@
           "filename": "1520-maximum-number-of-non-overlapping-substrings.java",
           "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.java",
           "sha": "26af8e1dafff748f5aa3ed6abf631836c37220c9",
-          "lastSyncedAt": "2026-10-22T18:32:43.897Z"
+          "lastSyncedAt": "2026-12-29T06:15:59.489Z"
         }
       ]
     },
