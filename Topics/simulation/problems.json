@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-29T10:47:51.012Z",
+  "updatedAt": "2026-12-29T10:52:26.887Z",
   "problems": [
     {
       "frontendId": "67",
@@ -403,7 +403,7 @@
           "filename": "2553-separate-the-digits-in-an-array.c",
           "path": "2553-separate-the-digits-in-an-array/2553-separate-the-digits-in-an-array.c",
           "sha": "fd08231ac38781c866056f58d80c9d281bc80f56",
-          "lastSyncedAt": "2026-12-29T06:31:43.355Z"
+          "lastSyncedAt": "2026-12-29T10:52:26.887Z"
         }
       ]
     },
