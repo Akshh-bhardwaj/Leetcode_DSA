@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:46:56.149Z",
+  "updatedAt": "2026-12-29T10:47:05.822Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4111,7 +4111,7 @@
           "filename": "3559-number-of-ways-to-assign-edge-weights-ii.c",
           "path": "3559-number-of-ways-to-assign-edge-weights-ii/3559-number-of-ways-to-assign-edge-weights-ii.c",
           "sha": "9c53e663e8b2a459573cbd6c815afca46eb3e33d",
-          "lastSyncedAt": "2026-12-29T07:18:11.523Z"
+          "lastSyncedAt": "2026-12-29T10:47:05.822Z"
         }
       ]
     },
