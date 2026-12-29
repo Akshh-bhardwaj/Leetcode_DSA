@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:15:02.779Z",
+  "updatedAt": "2026-12-29T11:15:28.291Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1431,7 +1431,7 @@
           "filename": "1351-count-negative-numbers-in-a-sorted-matrix.c",
           "path": "1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.c",
           "sha": "802568158d0825be86ab58b6d8f353d76022af3f",
-          "lastSyncedAt": "2026-12-29T06:53:14.502Z"
+          "lastSyncedAt": "2026-12-29T11:15:28.291Z"
         }
       ]
     },
