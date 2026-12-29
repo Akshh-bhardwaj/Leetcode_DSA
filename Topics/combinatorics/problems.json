@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-29T10:36:37.774Z",
+  "updatedAt": "2026-12-29T11:20:54.363Z",
   "problems": [
     {
       "frontendId": "1621",
@@ -43,7 +43,7 @@
           "filename": "3577-count-the-number-of-computer-unlocking-permutations.c",
           "path": "3577-count-the-number-of-computer-unlocking-permutations/3577-count-the-number-of-computer-unlocking-permutations.c",
           "sha": "8010e7ec185239987ec262ef86943f6c76025283",
-          "lastSyncedAt": "2026-12-29T06:58:19.412Z"
+          "lastSyncedAt": "2026-12-29T11:20:54.363Z"
         }
       ]
     }
