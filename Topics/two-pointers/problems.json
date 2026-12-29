@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-29T10:39:33.674Z",
+  "updatedAt": "2026-12-29T10:41:02.567Z",
   "problems": [
     {
       "frontendId": "5",
@@ -223,7 +223,7 @@
           "filename": "0088-merge-sorted-array.java",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.java",
           "sha": "513ece39c424b8959e5afa5103f9d4b979f09703",
-          "lastSyncedAt": "2026-12-29T10:20:22.919Z"
+          "lastSyncedAt": "2026-12-29T10:41:02.567Z"
         }
       ]
     },
