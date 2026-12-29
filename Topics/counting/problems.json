@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-29T10:45:43.911Z",
+  "updatedAt": "2026-12-29T10:55:19.960Z",
   "problems": [
     {
       "frontendId": "383",
@@ -123,7 +123,7 @@
           "filename": "2833-furthest-point-from-origin.c",
           "path": "2833-furthest-point-from-origin/2833-furthest-point-from-origin.c",
           "sha": "4f7b70d810ebdee95e65b88f8755ea96f9339f14",
-          "lastSyncedAt": "2026-12-29T06:34:27.314Z"
+          "lastSyncedAt": "2026-12-29T10:55:19.960Z"
         }
       ]
     },
