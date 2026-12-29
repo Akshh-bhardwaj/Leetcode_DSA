@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:18:23.999Z",
+  "updatedAt": "2026-12-29T11:18:33.474Z",
   "problems": [
     {
       "frontendId": "1",
@@ -831,7 +831,7 @@
           "filename": "0636-exclusive-time-of-functions.c",
           "path": "0636-exclusive-time-of-functions/0636-exclusive-time-of-functions.c",
           "sha": "c3e0af2620626f2f0aa2ca8619fe2d4b05878b37",
-          "lastSyncedAt": "2026-12-29T06:56:06.942Z"
+          "lastSyncedAt": "2026-12-29T11:18:33.474Z"
         }
       ]
     },
