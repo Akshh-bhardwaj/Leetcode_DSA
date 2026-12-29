@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:28:52.967Z",
+  "updatedAt": "2026-12-29T11:29:02.316Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2051,7 +2051,7 @@
           "filename": "1792-maximum-average-pass-ratio.c",
           "path": "1792-maximum-average-pass-ratio/1792-maximum-average-pass-ratio.c",
           "sha": "7de5ee3e3a5e381eeefaa64b4a1bc971e5281739",
-          "lastSyncedAt": "2026-10-22T19:19:08.126Z"
+          "lastSyncedAt": "2026-12-29T11:29:02.316Z"
         }
       ]
     },
