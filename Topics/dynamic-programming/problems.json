@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T11:08:35.299Z",
+  "updatedAt": "2026-12-29T11:09:17.303Z",
   "problems": [
     {
       "frontendId": "5",
@@ -939,7 +939,7 @@
           "filename": "2977-minimum-cost-to-convert-string-ii.c",
           "path": "2977-minimum-cost-to-convert-string-ii/2977-minimum-cost-to-convert-string-ii.c",
           "sha": "c8d0442312a6e9e2c4c1e5a27044e350ec1582aa",
-          "lastSyncedAt": "2026-12-29T06:47:13.482Z"
+          "lastSyncedAt": "2026-12-29T11:09:17.303Z"
         }
       ]
     },
