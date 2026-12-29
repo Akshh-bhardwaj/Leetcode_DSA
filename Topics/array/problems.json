@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:56:49.587Z",
+  "updatedAt": "2026-12-29T10:57:00.938Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2867,7 +2867,7 @@
           "filename": "2463-minimum-total-distance-traveled.c",
           "path": "2463-minimum-total-distance-traveled/2463-minimum-total-distance-traveled.c",
           "sha": "5a46a5ec6438256dadacca5b38f66acc480427a2",
-          "lastSyncedAt": "2026-12-29T06:35:48.596Z"
+          "lastSyncedAt": "2026-12-29T10:57:00.938Z"
         }
       ]
     },
