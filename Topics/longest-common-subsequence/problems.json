@@ -5,7 +5,7 @@
     "name": "Longest Common Subsequence",
     "tagId": "122080"
   },
-  "updatedAt": "2026-12-29T11:13:02.634Z",
+  "updatedAt": "2026-12-29T11:13:36.536Z",
   "problems": [
     {
       "frontendId": "712",
@@ -43,7 +43,7 @@
           "filename": "1458-max-dot-product-of-two-subsequences.c",
           "path": "1458-max-dot-product-of-two-subsequences/1458-max-dot-product-of-two-subsequences.c",
           "sha": "a5c3677242ff4c9e1bf7d853a3082733b555f880",
-          "lastSyncedAt": "2026-12-29T06:51:26.702Z"
+          "lastSyncedAt": "2026-12-29T11:13:36.536Z"
         }
       ]
     }
