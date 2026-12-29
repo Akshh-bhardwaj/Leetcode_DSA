@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:21:52.736Z",
+  "updatedAt": "2026-12-29T10:22:00.718Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1567,7 +1567,7 @@
           "filename": "2213-longest-substring-of-one-repeating-character.java",
           "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.java",
           "sha": "d3a93f3e6a6eef8f2c1284c9eedba31ea96e3842",
-          "lastSyncedAt": "2026-12-29T07:14:42.723Z"
+          "lastSyncedAt": "2026-12-29T10:22:00.718Z"
         }
       ]
     },
