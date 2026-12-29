@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-29T10:20:34.926Z",
+  "updatedAt": "2026-12-29T10:25:44.914Z",
   "problems": [
     {
       "frontendId": "4",
@@ -103,7 +103,7 @@
           "filename": "0307-range-sum-query-mutable.java",
           "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.java",
           "sha": "5653c638564b4aa88e4461e0266393f2a40d1f77",
-          "lastSyncedAt": "2026-12-29T10:07:39.010Z"
+          "lastSyncedAt": "2026-12-29T10:25:44.914Z"
         }
       ]
     },
