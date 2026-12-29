@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T10:58:26.908Z",
+  "updatedAt": "2026-12-29T11:02:19.854Z",
   "problems": [
     {
       "frontendId": "4",
@@ -459,7 +459,7 @@
           "filename": "3296-minimum-number-of-seconds-to-make-mountain-height-zero.c",
           "path": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/3296-minimum-number-of-seconds-to-make-mountain-height-zero.c",
           "sha": "96579b3c9f1f3ba8814224a7f41e8880b14b8259",
-          "lastSyncedAt": "2026-12-29T06:40:38.040Z"
+          "lastSyncedAt": "2026-12-29T11:02:19.854Z"
         }
       ]
     },
