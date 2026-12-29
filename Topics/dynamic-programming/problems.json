@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T10:57:00.938Z",
+  "updatedAt": "2026-12-29T10:57:19.796Z",
   "problems": [
     {
       "frontendId": "5",
@@ -471,7 +471,7 @@
           "filename": "1320-minimum-distance-to-type-a-word-using-two-fingers.c",
           "path": "1320-minimum-distance-to-type-a-word-using-two-fingers/1320-minimum-distance-to-type-a-word-using-two-fingers.c",
           "sha": "30fd0d1b8f664483bd615d76b5d40f720efb5988",
-          "lastSyncedAt": "2026-12-29T06:36:03.766Z"
+          "lastSyncedAt": "2026-12-29T10:57:19.796Z"
         }
       ]
     },
