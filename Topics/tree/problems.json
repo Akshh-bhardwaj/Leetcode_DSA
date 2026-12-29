@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-29T11:07:34.612Z",
+  "updatedAt": "2026-12-29T11:07:52.855Z",
   "problems": [
     {
       "frontendId": "104",
@@ -43,7 +43,7 @@
           "filename": "0110-balanced-binary-tree.c",
           "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.c",
           "sha": "588abcc49b32493ce024dc226ad2250c01f666c7",
-          "lastSyncedAt": "2026-12-29T06:45:50.758Z"
+          "lastSyncedAt": "2026-12-29T11:07:52.855Z"
         }
       ]
     },
