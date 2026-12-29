@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-29T10:37:55.140Z",
+  "updatedAt": "2026-12-29T10:38:32.809Z",
   "problems": [
     {
       "frontendId": "48",
@@ -83,7 +83,7 @@
           "filename": "0378-kth-smallest-element-in-a-sorted-matrix.java",
           "path": "0378-kth-smallest-element-in-a-sorted-matrix/0378-kth-smallest-element-in-a-sorted-matrix.java",
           "sha": "0333ab3616cbb0ebf6ca95dfc3b965da6615bc59",
-          "lastSyncedAt": "2026-12-29T10:18:18.343Z"
+          "lastSyncedAt": "2026-12-29T10:38:32.809Z"
         }
       ]
     },
