@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-29T10:34:51.828Z",
+  "updatedAt": "2026-12-29T10:36:50.175Z",
   "problems": [
     {
       "frontendId": "5",
@@ -643,7 +643,7 @@
           "filename": "2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.java",
           "sha": "606cd74c3f789dc8d8dd29f88612d9defa0d2c30",
-          "lastSyncedAt": "2026-12-29T10:16:44.149Z"
+          "lastSyncedAt": "2026-12-29T10:36:50.175Z"
         }
       ]
     },
