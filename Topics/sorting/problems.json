@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-29T11:16:20.836Z",
+  "updatedAt": "2026-12-29T11:17:18.225Z",
   "problems": [
     {
       "frontendId": "15",
@@ -663,7 +663,7 @@
           "filename": "2092-find-all-people-with-secret.c",
           "path": "2092-find-all-people-with-secret/2092-find-all-people-with-secret.c",
           "sha": "06e8cf29992600691e78bb1ea2670db4ab8608e7",
-          "lastSyncedAt": "2026-12-29T06:55:00.411Z"
+          "lastSyncedAt": "2026-12-29T11:17:18.225Z"
         }
       ]
     },
