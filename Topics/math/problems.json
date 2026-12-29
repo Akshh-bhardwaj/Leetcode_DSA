@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-29T06:18:05.291Z",
+  "updatedAt": "2026-12-29T06:18:09.801Z",
   "problems": [
     {
       "frontendId": "2",
@@ -1439,7 +1439,7 @@
           "filename": "3871-count-commas-in-range-ii.java",
           "path": "3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.java",
           "sha": "2765274056d5fb8c8636342519a6fad420eff7d7",
-          "lastSyncedAt": "2026-10-22T18:34:48.580Z"
+          "lastSyncedAt": "2026-12-29T06:18:09.801Z"
         }
       ]
     },
