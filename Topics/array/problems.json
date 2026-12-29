@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:58:50.342Z",
+  "updatedAt": "2026-12-29T10:59:27.575Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2967,7 +2967,7 @@
           "filename": "2573-find-the-string-with-lcp.c",
           "path": "2573-find-the-string-with-lcp/2573-find-the-string-with-lcp.c",
           "sha": "8899d019c3ed267d63829dc60282faebc99b415f",
-          "lastSyncedAt": "2026-12-29T06:38:00.908Z"
+          "lastSyncedAt": "2026-12-29T10:59:27.575Z"
         }
       ]
     },
