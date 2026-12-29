@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T11:29:28.960Z",
+  "updatedAt": "2026-12-29T11:29:51.869Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1051,7 +1051,7 @@
           "filename": "2561-rearranging-fruits.c",
           "path": "2561-rearranging-fruits/2561-rearranging-fruits.c",
           "sha": "81300fcd0e81ac5f4c3c167e9205f0fa37053905",
-          "lastSyncedAt": "2026-10-21T19:44:36.901Z"
+          "lastSyncedAt": "2026-12-29T11:29:51.869Z"
         }
       ]
     },
