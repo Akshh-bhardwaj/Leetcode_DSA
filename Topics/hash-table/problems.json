@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T10:58:04.760Z",
+  "updatedAt": "2026-12-29T10:59:14.255Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1151,7 +1151,7 @@
           "filename": "2840-check-if-strings-can-be-made-equal-with-operations-ii.c",
           "path": "2840-check-if-strings-can-be-made-equal-with-operations-ii/2840-check-if-strings-can-be-made-equal-with-operations-ii.c",
           "sha": "f641f055c5362743a41fd6f2e8767eba49fbba3f",
-          "lastSyncedAt": "2026-12-29T06:37:47.437Z"
+          "lastSyncedAt": "2026-12-29T10:59:14.255Z"
         }
       ]
     },
