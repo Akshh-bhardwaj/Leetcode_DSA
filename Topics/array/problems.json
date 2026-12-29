@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:55:27.821Z",
+  "updatedAt": "2026-12-29T10:55:38.519Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2847,7 +2847,7 @@
           "filename": "2452-words-within-two-edits-of-dictionary.c",
           "path": "2452-words-within-two-edits-of-dictionary/2452-words-within-two-edits-of-dictionary.c",
           "sha": "eeb78cf19a31479a062f252e676f93fbc360708c",
-          "lastSyncedAt": "2026-12-29T06:34:45.319Z"
+          "lastSyncedAt": "2026-12-29T10:55:38.519Z"
         }
       ]
     },
