@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T10:24:55.839Z",
+  "updatedAt": "2026-12-29T10:25:18.009Z",
   "problems": [
     {
       "frontendId": "303",
@@ -351,7 +351,7 @@
           "filename": "2256-minimum-average-difference.java",
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "0b17e7fba48f035ba61e1eea6ab3a11bde13d36f",
-          "lastSyncedAt": "2026-12-29T10:07:20.426Z"
+          "lastSyncedAt": "2026-12-29T10:25:18.009Z"
         }
       ]
     },
