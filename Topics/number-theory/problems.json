@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-29T10:52:51.185Z",
+  "updatedAt": "2026-12-29T11:01:58.817Z",
   "problems": [
     {
       "frontendId": "1622",
@@ -23,7 +23,7 @@
           "filename": "1622-fancy-sequence.c",
           "path": "1622-fancy-sequence/1622-fancy-sequence.c",
           "sha": "e696cf1635a261b19d9cb6dc67665400f8d87dc9",
-          "lastSyncedAt": "2026-12-29T06:40:16.199Z"
+          "lastSyncedAt": "2026-12-29T11:01:58.817Z"
         }
       ]
     },
