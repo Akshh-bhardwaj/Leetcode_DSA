@@ -35,7 +35,7 @@ Similarly You cannot jump from index 3 to index 2 or index 1.
 <pre>
 <strong>Input:</strong> arr = [7,6,5,4,3,2,1], d = 1
 <strong>Output:</strong> 7
-<strong>Explanation:</strong> Start at index 0. You can visit all the indicies. 
+<strong>Explanation:</strong> Start at index 0. You can visit all the indices. 
 </pre>
 
 <p>&nbsp;</p>
