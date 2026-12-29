@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-29T10:47:22.769Z",
+  "updatedAt": "2026-12-29T10:48:22.809Z",
   "problems": [
     {
       "frontendId": "2",
@@ -1351,7 +1351,7 @@
           "filename": "3753-total-waviness-of-numbers-in-range-ii.c",
           "path": "3753-total-waviness-of-numbers-in-range-ii/3753-total-waviness-of-numbers-in-range-ii.c",
           "sha": "fc9b1ac8edb65e517b4bd14613e5b1d4c81daade",
-          "lastSyncedAt": "2026-12-29T07:19:18.691Z"
+          "lastSyncedAt": "2026-12-29T10:48:22.809Z"
         },
         {
           "language": "Java",
