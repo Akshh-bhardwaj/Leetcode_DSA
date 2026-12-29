@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T11:15:52.805Z",
+  "updatedAt": "2026-12-29T11:16:36.318Z",
   "problems": [
     {
       "frontendId": "3",
@@ -959,7 +959,7 @@
           "filename": "0960-delete-columns-to-make-sorted-iii.c",
           "path": "0960-delete-columns-to-make-sorted-iii/0960-delete-columns-to-make-sorted-iii.c",
           "sha": "8410e8a4805204417e5db5d6f1e434e3ac20dcd8",
-          "lastSyncedAt": "2026-12-29T06:54:20.514Z"
+          "lastSyncedAt": "2026-12-29T11:16:36.318Z"
         }
       ]
     },
