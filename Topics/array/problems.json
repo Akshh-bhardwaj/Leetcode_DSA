@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:25:07.413Z",
+  "updatedAt": "2026-12-29T11:25:17.884Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2727,7 +2727,7 @@
           "filename": "2257-count-unguarded-cells-in-the-grid.c",
           "path": "2257-count-unguarded-cells-in-the-grid/2257-count-unguarded-cells-in-the-grid.c",
           "sha": "b3a6ea25156d2991c50070527443b9a434892c7d",
-          "lastSyncedAt": "2026-10-22T19:15:50.214Z"
+          "lastSyncedAt": "2026-12-29T11:25:17.884Z"
         }
       ]
     },
