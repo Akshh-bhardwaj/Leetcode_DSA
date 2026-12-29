@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:20:18.776Z",
+  "updatedAt": "2026-12-29T11:20:32.025Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3811,7 +3811,7 @@
           "filename": "3433-count-mentions-per-user.c",
           "path": "3433-count-mentions-per-user/3433-count-mentions-per-user.c",
           "sha": "7dd7490f207f61510dfd249a4520365b6a871a04",
-          "lastSyncedAt": "2026-12-29T06:57:56.127Z"
+          "lastSyncedAt": "2026-12-29T11:20:32.025Z"
         }
       ]
     },
