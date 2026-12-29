@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:31:18.663Z",
+  "updatedAt": "2026-12-29T10:31:25.872Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4959,7 +4959,7 @@
           "filename": "4061-minimum-queen-moves-to-reach-target.java",
           "path": "4061-minimum-queen-moves-to-reach-target/4061-minimum-queen-moves-to-reach-target.java",
           "sha": "6e75cff3d8e0c5e5de1a8e12f0db8adf58b8625d",
-          "lastSyncedAt": "2026-12-29T10:12:00.271Z"
+          "lastSyncedAt": "2026-12-29T10:31:25.872Z"
         }
       ]
     },
