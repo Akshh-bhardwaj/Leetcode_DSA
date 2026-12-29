@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-29T10:47:22.769Z",
+  "updatedAt": "2026-12-29T10:51:31.736Z",
   "problems": [
     {
       "frontendId": "104",
@@ -143,7 +143,7 @@
           "filename": "1306-jump-game-iii.c",
           "path": "1306-jump-game-iii/1306-jump-game-iii.c",
           "sha": "38ccb599cc512ae7367b924f12bf8c05c093d1ca",
-          "lastSyncedAt": "2026-12-29T06:30:52.811Z"
+          "lastSyncedAt": "2026-12-29T10:51:31.736Z"
         }
       ]
     },
