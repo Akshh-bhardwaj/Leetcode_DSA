@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-29T11:07:22.176Z",
+  "updatedAt": "2026-12-29T11:11:26.952Z",
   "problems": [
     {
       "frontendId": "303",
@@ -103,7 +103,7 @@
           "filename": "1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold.c",
           "path": "1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold.c",
           "sha": "c5796cfda792d9eede6841b486247c0ca0a0b34d",
-          "lastSyncedAt": "2026-12-29T06:49:17.172Z"
+          "lastSyncedAt": "2026-12-29T11:11:26.952Z"
         }
       ]
     },
