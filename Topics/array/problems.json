@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T11:10:05.475Z",
+  "updatedAt": "2026-12-29T11:10:14.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2391,7 +2391,7 @@
           "filename": "1984-minimum-difference-between-highest-and-lowest-of-k-scores.c",
           "path": "1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.c",
           "sha": "4b6bd9b8996fa985e7c033efcb5191c7d2802dda",
-          "lastSyncedAt": "2026-12-29T06:48:08.218Z"
+          "lastSyncedAt": "2026-12-29T11:10:14.290Z"
         }
       ]
     },
