@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T11:04:27.921Z",
+  "updatedAt": "2026-12-29T11:04:43.331Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1119,7 +1119,7 @@
           "filename": "1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.c",
           "path": "1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one.c",
           "sha": "b2f85d8c7faf93b35f4ad113f3355e7f93052f17",
-          "lastSyncedAt": "2026-12-29T06:42:54.329Z"
+          "lastSyncedAt": "2026-12-29T11:04:43.331Z"
         }
       ]
     },
