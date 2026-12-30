@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T06:57:59.030Z",
+  "updatedAt": "2026-12-30T07:33:20.150Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,14 @@
           "path": "0006-zigzag-conversion/0006-zigzag-conversion.c",
           "sha": "f6d5adaba6b8777c92e42c83ef4a1db053e7acc9",
           "lastSyncedAt": "2026-12-29T11:31:42.920Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0006-zigzag-conversion.java",
+          "path": "0006-zigzag-conversion/0006-zigzag-conversion.java",
+          "sha": "aaa9be18707c3dba4a579253384ae110f0254ebf",
+          "lastSyncedAt": "2026-12-30T07:33:20.150Z"
         }
       ]
     },
