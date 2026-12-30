@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 395 | 129 | 193 | 73 |
+| 396 | 130 | 193 | 73 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 14 days | 245 |
+| 1 days | 14 days | 246 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-29 | 1 |
 | 2026-09-30 | 2 |
 | 2026-10-04 | 2 |
 | 2026-10-06 | 1 |
@@ -29,12 +28,13 @@
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 248 | 63% |
+| Array | 249 | 63% |
 | String | 108 | 27% |
 | Hash Table | 92 | 23% |
 | Math | 74 | 19% |
@@ -50,7 +50,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 248 |
+| [Array](Topics/array/) | 249 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
@@ -121,7 +121,7 @@
 | [Shortest Path](Topics/shortest-path/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 31 |
-| [Sliding Window](Topics/sliding-window/) | 18 |
+| [Sliding Window](Topics/sliding-window/) | 19 |
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 62 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
