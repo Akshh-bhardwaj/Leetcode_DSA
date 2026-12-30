@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 397 | 130 | 194 | 73 |
+| 398 | 130 | 194 | 74 |
 
 ## Activity
 
@@ -28,15 +28,15 @@
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-28 | 1 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 250 | 63% |
-| String | 108 | 27% |
-| Hash Table | 92 | 23% |
+| String | 109 | 27% |
+| Hash Table | 93 | 23% |
 | Math | 74 | 19% |
 | Dynamic Programming | 65 | 16% |
 | Sorting | 62 | 16% |
@@ -86,7 +86,7 @@
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 42 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 92 |
+| [Hash Table](Topics/hash-table/) | 93 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 16 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -121,13 +121,13 @@
 | [Shortest Path](Topics/shortest-path/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 31 |
-| [Sliding Window](Topics/sliding-window/) | 20 |
+| [Sliding Window](Topics/sliding-window/) | 21 |
 | [Sort](Topics/sort/) | 1 |
 | [Sorting](Topics/sorting/) | 62 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
 | [Stack](Topics/stack/) | 25 |
-| [String](Topics/string/) | 108 |
+| [String](Topics/string/) | 109 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
 | [Tree](Topics/tree/) | 14 |
