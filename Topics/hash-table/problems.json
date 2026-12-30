@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T11:30:53.999Z",
+  "updatedAt": "2026-12-30T06:57:59.030Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.c",
           "sha": "ea02c13922d9889f495df9f6dc0f1b854d23362d",
           "lastSyncedAt": "2026-12-29T11:30:42.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "30",
+      "title": "Substring with Concatenation of All Words",
+      "slug": "substring-with-concatenation-of-all-words",
+      "problemName": "0030-substring-with-concatenation-of-all-words",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+      "folderPath": "0030-substring-with-concatenation-of-all-words/",
+      "readmePath": "0030-substring-with-concatenation-of-all-words/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0030-substring-with-concatenation-of-all-words.java",
+          "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java",
+          "sha": "de0396bf67ad6110feae2d01958643bd585b3457",
+          "lastSyncedAt": "2026-12-30T06:57:59.030Z"
         }
       ]
     },
