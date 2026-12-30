@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T11:31:58.721Z",
+  "updatedAt": "2026-12-30T06:04:33.330Z",
   "problems": [
     {
       "frontendId": "4",
@@ -132,6 +132,26 @@
           "path": "0154-find-minimum-in-rotated-sorted-array-ii/0154-find-minimum-in-rotated-sorted-array-ii.c",
           "sha": "4d2a12d5063cefbeb76c68b3e3f7a2138c281a87",
           "lastSyncedAt": "2026-12-29T10:51:40.917Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "0209-minimum-size-subarray-sum/",
+      "readmePath": "0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "f9b2df66d24b459ed396b8bdcf95c7e4a6baaa2c",
+          "lastSyncedAt": "2026-12-30T06:04:33.330Z"
         }
       ]
     },
