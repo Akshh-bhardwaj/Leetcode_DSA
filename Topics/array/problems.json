@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T06:04:33.330Z",
+  "updatedAt": "2026-12-30T06:21:09.163Z",
   "problems": [
     {
       "frontendId": "1",
@@ -772,6 +772,14 @@
           "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.c",
           "sha": "9333c04e319e474bfeecc8091ffeda546082554d",
           "lastSyncedAt": "2026-12-29T11:19:34.004Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0485-max-consecutive-ones.java",
+          "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.java",
+          "sha": "196966c9c7da3e4d6268c9d87e97c6ce9a865e83",
+          "lastSyncedAt": "2026-12-30T06:21:09.163Z"
         }
       ]
     },
