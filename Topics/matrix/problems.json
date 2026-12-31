@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-29T11:29:10.619Z",
+  "updatedAt": "2026-12-31T06:45:35.461Z",
   "problems": [
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0037-sudoku-solver.java",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.java",
+          "sha": "5ac064ad70fc928d5e8b156e0d216f87ce6bd758",
+          "lastSyncedAt": "2026-12-31T06:45:35.461Z"
+        }
+      ]
+    },
     {
       "frontendId": "48",
       "title": "Rotate Image",
