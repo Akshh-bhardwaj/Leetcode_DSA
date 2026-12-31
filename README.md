@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 398 | 130 | 194 | 74 |
+| 399 | 130 | 194 | 75 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 14 days | 246 |
+| 2 days | 14 days | 247 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-30 | 2 |
 | 2026-10-04 | 2 |
 | 2026-10-06 | 1 |
 | 2026-10-07 | 2 |
@@ -29,20 +28,21 @@
 | 2026-12-09 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 3 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 250 | 63% |
+| Array | 251 | 63% |
 | String | 109 | 27% |
-| Hash Table | 93 | 23% |
+| Hash Table | 94 | 24% |
 | Math | 74 | 19% |
 | Dynamic Programming | 65 | 16% |
 | Sorting | 62 | 16% |
+| Matrix | 43 | 11% |
 | Prefix Sum | 43 | 11% |
 | Greedy | 42 | 11% |
-| Matrix | 42 | 11% |
 | Two Pointers | 37 | 9% |
 
 ## Topics
@@ -50,8 +50,9 @@
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
-| [Array](Topics/array/) | 250 |
-| [Backtracking](Topics/backtracking/) | 8 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 251 |
+| [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 36 |
@@ -67,6 +68,7 @@
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Counting](Topics/counting/) | 10 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
+| [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 20 |
 | [Design](Topics/design/) | 4 |
@@ -86,7 +88,7 @@
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 42 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 93 |
+| [Hash Table](Topics/hash-table/) | 94 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 16 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -98,7 +100,7 @@
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 74 |
-| [Matrix](Topics/matrix/) | 42 |
+| [Matrix](Topics/matrix/) | 43 |
 | [Minimax](Topics/minimax-algorithm/) | 3 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
