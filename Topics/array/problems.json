@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T06:21:09.163Z",
+  "updatedAt": "2026-12-31T06:45:35.461Z",
   "problems": [
     {
       "frontendId": "1",
@@ -232,6 +232,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.c",
           "sha": "2bc6ce57d3840151d80e0c98805adc12b42d4d37",
           "lastSyncedAt": "2026-12-29T11:28:22.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0037-sudoku-solver.java",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.java",
+          "sha": "5ac064ad70fc928d5e8b156e0d216f87ce6bd758",
+          "lastSyncedAt": "2026-12-31T06:45:35.461Z"
         }
       ]
     },
