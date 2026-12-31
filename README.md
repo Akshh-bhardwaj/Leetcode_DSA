@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 399 | 130 | 194 | 75 |
+| 400 | 130 | 195 | 75 |
 
 ## Activity
 
@@ -28,7 +28,7 @@
 | 2026-12-09 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
@@ -37,13 +37,13 @@
 | Array | 251 | 63% |
 | String | 109 | 27% |
 | Hash Table | 94 | 24% |
-| Math | 74 | 19% |
+| Math | 75 | 19% |
 | Dynamic Programming | 65 | 16% |
 | Sorting | 62 | 16% |
 | Matrix | 43 | 11% |
 | Prefix Sum | 43 | 11% |
 | Greedy | 42 | 11% |
-| Two Pointers | 37 | 9% |
+| Binary Search | 37 | 9% |
 
 ## Topics
 
@@ -55,7 +55,7 @@
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 36 |
+| [Binary Search](Topics/binary-search/) | 37 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 25 |
@@ -99,7 +99,7 @@
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 74 |
+| [Math](Topics/math/) | 75 |
 | [Matrix](Topics/matrix/) | 43 |
 | [Minimax](Topics/minimax-algorithm/) | 3 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
