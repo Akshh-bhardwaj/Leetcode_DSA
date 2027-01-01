@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 402 | 131 | 195 | 76 |
+| 403 | 131 | 196 | 76 |
 
 ## Activity
 
@@ -28,13 +28,13 @@
 | 2026-12-28 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 2 |
-| 2027-01-01 | 2 |
+| 2027-01-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 252 | 63% |
+| Array | 253 | 63% |
 | String | 109 | 27% |
 | Hash Table | 94 | 23% |
 | Math | 75 | 19% |
@@ -43,7 +43,7 @@
 | Matrix | 43 | 11% |
 | Prefix Sum | 43 | 11% |
 | Greedy | 42 | 10% |
-| Binary Search | 39 | 10% |
+| Binary Search | 40 | 10% |
 
 ## Topics
 
@@ -51,11 +51,11 @@
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 252 |
+| [Array](Topics/array/) | 253 |
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 39 |
+| [Binary Search](Topics/binary-search/) | 40 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 25 |
@@ -105,10 +105,10 @@
 | [Minimax](Topics/minimax-algorithm/) | 3 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 5 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 6 |
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
-| [Ordered Set](Topics/ordered-set/) | 5 |
+| [Ordered Set](Topics/ordered-set/) | 6 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 3 |
 | [Polygons](Topics/polygons/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 43 |
@@ -129,7 +129,7 @@
 | [Sorting](Topics/sorting/) | 63 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
-| [Stack](Topics/stack/) | 25 |
+| [Stack](Topics/stack/) | 26 |
 | [String](Topics/string/) | 109 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Sweep Line](Topics/sweep-line/) | 1 |
