@@ -5,8 +5,28 @@
     "name": "Longest Increasing Subsequence",
     "tagId": "122079"
   },
-  "updatedAt": "2026-12-29T11:16:58.019Z",
+  "updatedAt": "2027-01-01T06:17:42.333Z",
   "problems": [
+    {
+      "frontendId": "354",
+      "title": "Russian Doll Envelopes",
+      "slug": "russian-doll-envelopes",
+      "problemName": "0354-russian-doll-envelopes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/russian-doll-envelopes/",
+      "folderPath": "0354-russian-doll-envelopes/",
+      "readmePath": "0354-russian-doll-envelopes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0354-russian-doll-envelopes.java",
+          "path": "0354-russian-doll-envelopes/0354-russian-doll-envelopes.java",
+          "sha": "5d5fad3a1051bb642ca5aef33c1c12c5f8e41ec9",
+          "lastSyncedAt": "2027-01-01T06:17:42.333Z"
+        }
+      ]
+    },
     {
       "frontendId": "944",
       "title": "Delete Columns to Make Sorted",
