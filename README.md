@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 400 | 130 | 195 | 75 |
+| 401 | 131 | 195 | 75 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 14 days | 247 |
+| 3 days | 14 days | 248 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-04 | 2 |
 | 2026-10-06 | 1 |
 | 2026-10-07 | 2 |
 | 2026-10-08 | 1 |
@@ -29,6 +28,7 @@
 | 2026-12-28 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 2 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@
 | --- | ---: | ---: |
 | Array | 251 | 63% |
 | String | 109 | 27% |
-| Hash Table | 94 | 24% |
+| Hash Table | 94 | 23% |
 | Math | 75 | 19% |
 | Dynamic Programming | 65 | 16% |
-| Sorting | 62 | 16% |
+| Sorting | 62 | 15% |
 | Matrix | 43 | 11% |
 | Prefix Sum | 43 | 11% |
-| Greedy | 42 | 11% |
-| Binary Search | 37 | 9% |
+| Greedy | 42 | 10% |
+| Binary Search | 38 | 9% |
 
 ## Topics
 
@@ -55,7 +55,7 @@
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 37 |
+| [Binary Search](Topics/binary-search/) | 38 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 25 |
@@ -91,6 +91,7 @@
 | [Hash Table](Topics/hash-table/) | 94 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 16 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
