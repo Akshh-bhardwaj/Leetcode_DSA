@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2027-01-01T06:25:27.955Z",
+  "updatedAt": "2027-01-01T06:31:05.507Z",
   "problems": [
     {
       "frontendId": "2",
@@ -52,6 +52,14 @@
           "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "82be5961f9daef049e16e014b8891f0b7e16426f",
           "lastSyncedAt": "2027-01-01T06:25:27.955Z"
+        },
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0019-remove-nth-node-from-end-of-list.py",
+          "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py",
+          "sha": "bf44eb6c0dde615563a23a288fdc24a84498e047",
+          "lastSyncedAt": "2027-01-01T06:31:05.507Z"
         }
       ]
     },
