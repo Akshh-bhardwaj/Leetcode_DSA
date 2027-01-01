@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 401 | 131 | 195 | 75 |
+| 402 | 131 | 195 | 76 |
 
 ## Activity
 
@@ -28,22 +28,22 @@
 | 2026-12-28 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 2 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 251 | 63% |
+| Array | 252 | 63% |
 | String | 109 | 27% |
 | Hash Table | 94 | 23% |
 | Math | 75 | 19% |
-| Dynamic Programming | 65 | 16% |
-| Sorting | 62 | 15% |
+| Dynamic Programming | 66 | 16% |
+| Sorting | 63 | 16% |
 | Matrix | 43 | 11% |
 | Prefix Sum | 43 | 11% |
 | Greedy | 42 | 10% |
-| Binary Search | 38 | 9% |
+| Binary Search | 39 | 10% |
 
 ## Topics
 
@@ -51,11 +51,11 @@
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 251 |
+| [Array](Topics/array/) | 252 |
 | [Backtracking](Topics/backtracking/) | 9 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 38 |
+| [Binary Search](Topics/binary-search/) | 39 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 25 |
@@ -76,7 +76,7 @@
 | [Divide and Conquer](Topics/divide-and-conquer/) | 11 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 65 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 66 |
 | [Enumeration](Topics/enumeration/) | 11 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
@@ -97,7 +97,7 @@
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 2 |
-| [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
+| [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 75 |
@@ -126,7 +126,7 @@
 | [Simulation](Topics/simulation/) | 31 |
 | [Sliding Window](Topics/sliding-window/) | 21 |
 | [Sort](Topics/sort/) | 1 |
-| [Sorting](Topics/sorting/) | 62 |
+| [Sorting](Topics/sorting/) | 63 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Sqrt Decomposition](Topics/sqrt-decomposition/) | 1 |
 | [Stack](Topics/stack/) | 25 |
